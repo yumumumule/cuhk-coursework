@@ -10,6 +10,8 @@ from STAT3008 at CUHK.
 - Regression Diagnostics
 - Indicator Variables and Interaction Terms
 - Response Transformations
+- Autocorrelation and Multicollinearity
+- Ridge Regression and Model Selection
 
 ## Assignments
 
@@ -18,3 +20,4 @@ from STAT3008 at CUHK.
 | [Homework 1](HW1/) | Hypothesis testing, covariance, correlation, and simple regression |
 | [Homework 2](HW2/) | Multiple regression, joint tests, and regression diagnostics |
 | [Homework 3](HW3/) | Indicator variables, interactions, nested-model tests, and logit transformations |
+| [Homework 4](HW4/) | Autocorrelation, multicollinearity, ridge regression, and model selection |
