@@ -12,6 +12,7 @@ from STAT3008 at CUHK.
 - Response Transformations
 - Autocorrelation and Multicollinearity
 - Ridge Regression and Model Selection
+- Logistic Regression
 
 ## Assignments
 
@@ -21,3 +22,4 @@ from STAT3008 at CUHK.
 | [Homework 2](HW2/) | Multiple regression, joint tests, and regression diagnostics |
 | [Homework 3](HW3/) | Indicator variables, interactions, nested-model tests, and logit transformations |
 | [Homework 4](HW4/) | Autocorrelation, multicollinearity, ridge regression, and model selection |
+| [Homework 5](HW5/) | Logistic regression, likelihood-ratio tests, and AIC-based subset selection |
